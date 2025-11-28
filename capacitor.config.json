@@ -1,0 +1,5 @@
+{
+  "appId": "com.blocknote.app",
+  "appName": "BlockNote",
+  "webDir": "dist"
+}
